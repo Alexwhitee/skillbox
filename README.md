@@ -7,17 +7,21 @@
 | 场景 | 文件夹 | 入口 |
 | --- | --- | ---: |
 | [通用](#通用) | [`common`](skills/common/) | 4 个独立技能 |
-| [应用开发与集成](#应用开发与集成) | [`application-development`](skills/application-development/) | 10 个独立技能 |
+| [应用开发与集成](#应用开发与集成) | [`application-development`](skills/application-development/) | 11 个独立技能 |
 | [工程协作与验收](#工程协作与验收) | [`engineering-workflow`](skills/engineering-workflow/) | 11 个独立技能 |
 | [部署与安全运维](#部署与安全运维) | [`deployment-and-security`](skills/deployment-and-security/) | 9 个独立技能 |
 | [模型渠道与成本](#模型渠道与成本) | [`model-operations`](skills/model-operations/) | 4 个独立技能 |
 | [检索与数据处理](#检索与数据处理) | [`search-and-data`](skills/search-and-data/) | 2 个独立技能 |
-| [写作与办公文档](#写作与办公文档) | [`writing-and-documents`](skills/writing-and-documents/) | 7 个独立技能 |
-| [图像音频与视频](#图像音频与视频) | [`media-production`](skills/media-production/) | 8 个独立技能 |
-| [求职采购与娱乐](#求职采购与娱乐) | [`personal`](skills/personal/) | 2 个独立技能、1 个独立仓库 |
+| [写作与办公文档](#写作与办公文档) | [`writing-and-documents`](skills/writing-and-documents/) | 14 个独立技能 |
+| [笔记与知识库](#笔记与知识库) | [`knowledge-management`](skills/knowledge-management/) | 5 个独立技能 |
+| [图像音频与视频](#图像音频与视频) | [`media-production`](skills/media-production/) | 12 个独立技能 |
+| [自媒体内容创作](#自媒体内容创作) | [`content-creation`](skills/content-creation/) | 13 个独立技能 |
+| [求职采购与娱乐](#求职采购与娱乐) | [`personal`](skills/personal/) | 5 个独立技能、1 个独立仓库 |
 | [游戏开发](#游戏开发) | [`game-development`](skills/game-development/) | 1 个套件，共 80 份技能文件 |
 
-主仓库有 57 个独立技能、6 个 Hyper-Extract 子技能和 1 份视频套件内的 Manim 副本。游戏开发套件和塔罗是本机的独立 Git 仓库，共有 81 份技能文件。它们的链接指向各自的本地仓库。
+主仓库有 90 个独立技能、6 个 Hyper-Extract 子技能、1 份视频套件内的 Manim 副本和 1 份口播成片内的 SVG 动效子技能。游戏开发套件和塔罗是本机的独立 Git 仓库，共有 81 份技能文件。它们的链接指向各自的本地仓库。
+
+2026-12-03 从本机的 `codex-skill-library` 迁入 33 个技能，笔记与知识库、自媒体内容创作是为它们新增的两个场景。迁入的 6 个上游仓库快照不带 `.git`。
 
 ## 通用
 
@@ -57,6 +61,7 @@
 | 查询 OpenAI 产品和 API 的官方接入文档 | [openai-docs](skills/application-development/openai-docs/SKILL.md) |
 | 开发 ChatGPT Apps SDK 应用，连接 MCP 服务与界面 | [chatgpt-apps](skills/application-development/chatgpt-apps/SKILL.md) |
 | 开发连接外部工具或服务的 MCP Server | [mcp-builder](skills/application-development/mcp-builder/SKILL.md) |
+| 用 HTML 做高保真原型、幻灯片、动画或信息图，并评审设计 | [huashu-design](skills/application-development/huashu-design-studio/SKILL.md) |
 
 ## 工程协作与验收
 
@@ -115,8 +120,29 @@ Hyper-Extract 子技能按工作顺序查找。选择抽取类型用 [brainstorm
 | 把图片、截图或扫描件还原为对象级可编辑的 PPT | [nature-image2ppt](skills/writing-and-documents/nature-image2ppt/SKILL.md) |
 | 给 PPT 增加跨页对象连续运动的 Morph 转场 | [morph-ppt](skills/writing-and-documents/morph-ppt/SKILL.md) |
 | 将从 HTML 导出的 PPT 与原稿对照，修复布局和内容偏差 | [pptx-html-fidelity-audit](skills/writing-and-documents/pptx-html-fidelity-audit/SKILL.md) |
+| 把纯文本或粗糙的 Markdown 整理成带 frontmatter 的规范文章 | [baoyu-format-markdown](skills/writing-and-documents/baoyu-format-markdown/SKILL.md) |
+| 按清单清理中文里的 AI 腔，例如段末总结、对比句式和黑话 | [deslop-zh](skills/writing-and-documents/deslop-zh/SKILL.md) |
+| 按场景和力度改写中英文文本，或只标注问题不改写 | [shuorenhua](skills/writing-and-documents/shuorenhua/SKILL.md) |
+| 把 Markdown 排成苹果风格的 PDF 白皮书 | [huashu-md-to-pdf](skills/writing-and-documents/huashu-md-to-pdf/SKILL.md) |
+| 从素材做到成品 PPTX，含 AI 插画和 18 种设计风格 | [huashu-slides](skills/writing-and-documents/huashu-slides/SKILL.md) |
+| 准备演讲或分享，检查大纲、开场和幻灯片讲法 | [huashu-speech-coach](skills/writing-and-documents/huashu-speech-coach/SKILL.md) |
+| 读懂 PDF、Word、PPTX、Excel、图片或压缩包，产出带出处的理解笔记 | [light-file-reading](skills/writing-and-documents/light-file-reading/SKILL.md) |
+
+`humanizer-zh`、`deslop-zh` 和 `shuorenhua` 都做去 AI 味：第一个润色已有文章并保留作者语气，第二个按清单清理中文，第三个按场景控制改写力度。
 
 `morph-ppt` 和 `officecli-data-dashboard` 分别引用 `officecli-pptx` 和 `officecli-xlsx` 的基础规则。本仓库记录了这两个场景技能，基础规则对应的技能目录需在使用环境中另行提供。
+
+## 笔记与知识库
+
+Obsidian 和 Notion 的笔记操作。写笔记内容、建数据库视图、批量读写和白板文件各有入口。
+
+| 要做的事 | 技能 |
+| --- | --- |
+| 写 Obsidian 笔记，用双链、嵌入、标注块和属性 | [obsidian-markdown](skills/knowledge-management/obsidian-markdown/SKILL.md) |
+| 给笔记建表格、卡片或列表视图，带筛选、公式和汇总 | [obsidian-bases](skills/knowledge-management/obsidian-bases/SKILL.md) |
+| 用命令行读写 Obsidian 库，或调试插件和主题 | [obsidian-cli](skills/knowledge-management/obsidian-cli/SKILL.md) |
+| 创建或修改 Obsidian 的白板文件 | [json-canvas](skills/knowledge-management/json-canvas/SKILL.md) |
+| 用 `ntn` 读写 Notion 页面、上传文件或部署 Worker | [notion-cli](skills/knowledge-management/notion-cli/SKILL.md) |
 
 ## 图像音频与视频
 
@@ -130,8 +156,36 @@ Hyper-Extract 子技能按工作顺序查找。选择抽取类型用 [brainstorm
 | 用 HTML 创作视频画面、转场、片头和动态字幕 | [hyperframes](skills/media-production/hyperframes/SKILL.md) |
 | 初始化、检查、预览或渲染 HyperFrames 项目 | [hyperframes-cli](skills/media-production/hyperframes-cli/SKILL.md) |
 | 制作数学推导、算法或技术概念的程序化动画 | [manim-video](skills/media-production/manim-video/SKILL.md) |
+| 下载视频、音频、字幕，或把内容提取成分段的文字稿 | [video-transcript-downloader](skills/media-production/video-transcript-downloader/SKILL.md) |
+| 抓取网站的品牌和素材，做成产品宣传片或产品演示 | [website-to-hyperframes](skills/media-production/website-to-hyperframes/SKILL.md) |
+| 安装 HyperFrames 注册表里的 block 和 component，并接入合成 | [hyperframes-registry](skills/media-production/hyperframes-registry/SKILL.md) |
+| 查在 HyperFrames 合成里写 GSAP 动画的写法 | [gsap](skills/media-production/gsap/SKILL.md) |
+
+`website-to-hyperframes`、`hyperframes-registry` 和 `gsap` 是 HyperFrames 的配套技能，和上表的 `hyperframes`、`hyperframes-cli` 一起用。
 
 `video-use` 的 Manim 工作流直接引用同包的 [manim-video 副本](skills/media-production/video-use/skills/manim-video/SKILL.md)。两份内容相同，独立使用时从上表进入。
+
+## 自媒体内容创作
+
+面向发布到公众号、小红书、抖音和视频号的内容，从选题、写稿、配图、排版到发布前的检查。通用的生图、配音和视频渲染工具在图像音频与视频里找。
+
+| 要做的事 | 技能 |
+| --- | --- |
+| 拆解对标抖音视频，写种草或千川投放脚本 | [huashu-douyin-script](skills/content-creation/huashu-douyin-script/SKILL.md) |
+| 把主题和素材做成小红书图文卡片或短视频脚本 | [xhs-writer](skills/content-creation/xhs-writer-skill/SKILL.md) |
+| 做小红书封面和配图 | [huashu-xhs-image](skills/content-creation/huashu-xhs-image/SKILL.md) |
+| 把文章排成能直接粘贴到公众号的 HTML | [gzh-design](skills/content-creation/gzh-design/SKILL.md) |
+| 做公众号封面、正文插图或信息图 | [huashu-wechat-image](skills/content-creation/huashu-wechat-image/SKILL.md) |
+| 检查视频标题、封面和开头承接 | [huashu-video-check](skills/content-creation/huashu-video-check/SKILL.md) |
+| 发布前审查视频、图文或带货内容的平台违规风险 | [self-media-compliance-review](skills/content-creation/self-media-compliance-review/SKILL.md) |
+| 诊断个人 IP 账号，规划定位、内容和变现 | [ip-entrepreneur](skills/content-creation/ip-entrepreneur-skills/SKILL.md) |
+| 剪掉口播里的口误和静音，并校对字幕 | [剪口播](skills/content-creation/剪口播/SKILL.md) |
+| 把剪好的口播配上素材和动画，合成成片 | [口播成片](skills/content-creation/口播成片/SKILL.md) |
+| 把剪视频时纠正的问题写回规则文档 | [自进化](skills/content-creation/自进化/SKILL.md) |
+| 用可复用的配方生产 AI 短视频，支持单镜头返工 | [capsule-cinema](skills/content-creation/capsule-cinema/skills/capsule-cinema/SKILL.md) |
+| 把一本书或长视频蒸馏成一组可调用的技能 | [cangjie-skill](skills/content-creation/cangjie-skill/SKILL.md) |
+
+`口播成片` 内含子技能 [ian-xiaohei-svg-motion](skills/content-creation/口播成片/动画/ian-xiaohei-svg-motion/SKILL.md)，做小黑漫画风格的 SVG 解释动画。`capsule-cinema` 是上游仓库的完整目录，入口在 `skills/capsule-cinema/`，运行时脚本在同级的 `scripts/` 和 `lib/`。
 
 ## 求职采购与娱乐
 
@@ -139,7 +193,12 @@ Hyper-Extract 子技能按工作顺序查找。选择抽取类型用 [brainstorm
 | --- | --- |
 | 根据职位描述调整简历中的经历、技能和成果 | [tailored-resume-generator](skills/personal/tailored-resume-generator/SKILL.md) |
 | 查询国内电商商品、供应商和比价 | [cn-ecommerce-search](skills/personal/cn-ecommerce-search/SKILL.md) |
+| 配置和运行本地的 Horosa 占星 MCP 服务 | [horosa-skill](skills/personal/horosa-skill/SKILL.md) |
+| 给 Codex 制作或修复动画宠物的精灵图集 | [hatch-pet](skills/personal/hatch-pet/SKILL.md) |
+| 用提问引导重新推导一个代码库的设计，准备面试讲解 | [rederive](skills/personal/rederive/skills/rederive/SKILL.md) |
 | 抽塔罗牌并解读牌阵，本机独立仓库 | [tarot](skills/personal/tarot-skill/SKILL.md) |
+
+`rederive` 是上游仓库的完整目录，入口在 `skills/rederive/`。
 
 ## 游戏开发
 
