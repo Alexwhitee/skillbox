@@ -1,0 +1,5 @@
+.DS_Store
+
+# Independent Git repositories in this checkout
+/skills/game-development/awesome-gamedev-agent-skills/
+/skills/personal/tarot-skill/

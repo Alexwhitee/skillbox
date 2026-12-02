@@ -1,0 +1,4 @@
+interface:
+  display_name: "先选工具，再完成任务"
+  short_description: "优先复用本地项目，按需下载 GitHub 工具并分类登记"
+  default_prompt: "使用 $tool-first 先查我的项目索引，按需下载 GitHub 工具到相应分类并更新索引，再完成当前任务。"
